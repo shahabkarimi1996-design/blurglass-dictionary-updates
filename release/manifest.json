@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "generatedAtMs": 1797252233568,
+  "signatureBase64": "MEYCIQDCTxKTDtTDIhvli7pkbiP+xcD0MQHUQbnXNqCcD9/TiAIhALlKvfAjI1iT7Kwfu93v4xnRwR5PgCW+tkvDhj2Iak3m",
+  "packages": [
+    {
+      "languageId": "fa",
+      "version": 2,
+      "format": "tsv_gz",
+      "compressedSizeBytes": 268987,
+      "sha256Hex": "8d70f669c7d7468cbc439923abd1bafb1d3434341f2f4e77b880ae97ba8649e3",
+      "signatureBase64": "MEQCIAgJ36jDuW8Lgn79OgEYb7uvwzobHWtTEhPDTdHtcKhIAiB7L7FMiKsQyD9wQ2XccKaJ4aITeAj0y8gtiBRcBggrRQ==",
+      "downloadUrl": "https://raw.githubusercontent.com/shahabkarimi1996-design/blurglass-dictionary-updates/main/release/fa_v2.tsv.gz"
+    },
+    {
+      "languageId": "en_qwerty",
+      "version": 2,
+      "format": "tsv_gz",
+      "compressedSizeBytes": 245698,
+      "sha256Hex": "6c9628341263ac34cf7133415d1dfbfc8731a778d30d2e70f6606061b7a65ef4",
+      "signatureBase64": "MEYCIQCG0I9AoG1TTj1+foVGlU/3V3wTsm02mcDBJoaHvjvN8wIhAP8rJF54OJmMS2Qq7ofisdeBfyP9nbzCjwPDY9Xaxd9Y",
+      "downloadUrl": "https://raw.githubusercontent.com/shahabkarimi1996-design/blurglass-dictionary-updates/main/release/en_qwerty_v2.tsv.gz"
+    }
+  ]
+}
